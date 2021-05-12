@@ -16,6 +16,13 @@ Welcome to the BRIC_Asset_Pricing_Project wiki!
 
 > Final presentation: June 07
 
+**The final presentation**
+
+Pitch your strategy
+Each student team will be present their results in a 25 minutes presentation followed by a 10 minutes Q&A part.
+The presentation should be in a product-pitch style. Potential structure:
+Introduction/Team presentation Motivation for your strategy Strategy design/methodology Simulated performance Summary
+
 > Thesis submission: June 21
 
 **Strategy**
