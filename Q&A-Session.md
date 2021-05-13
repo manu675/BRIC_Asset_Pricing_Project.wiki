@@ -1,0 +1,5 @@
+* Benchmark: year or month (We took the yearly is it fine ?) ?
+* MV.USD or WC7201 ?
+* Outlier as 131070, 321698 and 131280 in Brazil; Brazil going stonks
+* NA values: how to deal with them ?
+
