@@ -4,4 +4,5 @@
 * NA values: how to deal with them ?
 * Calculation of SMB: NA value in pf.size
 * China A shares included ?
+* We did everything we did and still have NA's ?
 
