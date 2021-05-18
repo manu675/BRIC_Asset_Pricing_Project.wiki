@@ -3,4 +3,5 @@
 * Outlier as 131070, 321698 and 131280 in Brazil; Brazil going stonks
 * NA values: how to deal with them ?
 * Calculation of SMB: NA value in pf.size
+* China A shares included ?
 
