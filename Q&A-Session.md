@@ -5,7 +5,8 @@
 * Calculation of SMB: NA value in pf.size
 * China A shares included ?
 * We did everything we did and still have NA's ?
-* Ask about creating A LMV column and MV.USD.June ?
+* Ask about creating A LMV column and MV.USD.June (Should we do it Company ID) ?
+* BM calculation : WC 03501 and WC07210
 
 
 
